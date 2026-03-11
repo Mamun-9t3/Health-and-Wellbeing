@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Health Companion</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Health Companion</a>
+      <button
+        class="menu-toggle"
+        onclick="toggleMenu()"
+        aria-label="Toggle menu"
+      >
+        &#9776;
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="wellness.html">Wellness</a></li>
+        <li><a href="symptoms.html">Symptoms</a></li>
+        <li><a href="clinics.html">Clinics</a></li>
+        <li><a href="chatbot.html">AI Doctor</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Your Personal <span class="highlight">Health Companion</span></h1>
+        <p>
+          Smart wellness tracking, AI-powered symptom checking, and instant
+          health guidance — all in one place.
+        </p>
+        <a href="#features" class="btn-primary">Explore Features</a>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <h2 class="section-title">What We Offer</h2>
+      <div class="card-grid">
+        <a href="wellness.html" class="card">
+          <div class="card-icon">🌿</div>
+          <h3>Wellness Timer</h3>
+          <p>
+            Stay productive with Pomodoro sessions and track healthy habits like
+            hydration, stretching, and breathing.
+          </p>
+          <span class="card-link">Get Started &rarr;</span>
+        </a>
+        <a href="symptoms.html" class="card">
+          <div class="card-icon">🧠</div>
+          <h3>Symptom Checker</h3>
+          <p>
+            Enter your symptoms and get instant suggestions on which specialist
+            you should consult.
+          </p>
+          <span class="card-link">Check Now &rarr;</span>
+        </a>
+        <a href="clinics.html" class="card">
+          <div class="card-icon">📍</div>
+          <h3>Find Hospitals</h3>
+          <p>
+            Locate nearby hospitals and clinics on an interactive map with just
+            one click.
+          </p>
+          <span class="card-link">Find Nearby &rarr;</span>
+        </a>
+        <a href="chatbot.html" class="card">
+          <div class="card-icon">🤖</div>
+          <h3>AI Doctor</h3>
+          <p>
+            Chat with our AI-powered health assistant for quick guidance on
+            common symptoms.
+          </p>
+          <span class="card-link">Ask Now &rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Health Companion. Your health, our priority.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
